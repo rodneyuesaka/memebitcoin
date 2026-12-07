@@ -57,6 +57,8 @@ The owner can do exactly two things:
 
 The owner cannot mint, burn, pause transfers, or move tokens held by others. There is no mint function after deployment.
 
+Because the contract is upgradeable, a future upgrade could technically change its behavior, including adding the ability to mint. Any upgrade requires 2 of the 3 Owner Safe signers. We also plan to place the owner role behind a timelock, so that any upgrade must be publicly scheduled on-chain and can only be executed after a mandatory waiting period. The timelock address and waiting period will be published here once it is in place.
+
 ---
 
 ## Custody
